@@ -1,0 +1,234 @@
+/* Global Styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1a2a6c, #b21f1f, #1a2a6c);
+    background-attachment: fixed;
+    color: #333;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.center-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.login-box, .dashboard-container, .form-container {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    padding: 30px;
+    width: 100%;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1a2a6c;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 10px 10px 0 0;
+    margin: -30px -30px 30px -30px;
+}
+
+.header h2 {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+/* Button Styles */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.blue {
+    background: #1a2a6c;
+    color: white;
+}
+
+.blue:hover {
+    background: #0d1b4d;
+    transform: translateY(-2px);
+}
+
+.green {
+    background: #28a745;
+    color: white;
+}
+
+.green:hover {
+    background: #218838;
+}
+
+.back {
+    background: #6c757d;
+    color: white;
+}
+
+.back:hover {
+    background: #5a6268;
+}
+
+.logout {
+    background: #dc3545;
+    color: white;
+}
+
+.logout:hover {
+    background: #bd2130;
+}
+
+.remove {
+    background: #ff6b6b;
+    color: white;
+    padding: 5px 10px;
+    font-size: 0.9rem;
+}
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+/* Form Elements */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #1a2a6c;
+    box-shadow: 0 0 5px rgba(26, 42, 108, 0.5);
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #1a2a6c;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f5f5f5;
+}
+
+.total-row {
+    font-weight: bold;
+    background-color: #e9ecef;
+}
+
+/* Dynamic Rows */
+.rows-container {
+    margin: 20px 0;
+}
+
+.result-row, .student-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.result-row > *, .student-row > * {
+    flex: 1 1 200px;
+}
+
+.result-row button, .student-row button {
+    flex: 0 0 auto;
+}
+
+/* Footer Styles */
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    background: #1a2a6c;
+    color: white;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: auto;
+    font-size: 0.9rem;
+}
+
+/* Error Messages */
+.error {
+    color: #dc3545;
+    background: #ffebee;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+    text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .result-row, .student-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .button-group {
+        flex-direction: column;
+    }
+    
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+/* Add to existing CSS */
+.error {
+    background-color: #ffebee;
+    color: #b71c1c;
+    padding: 15px;
+    border-radius: 5px;
+    margin: 15px 0;
+    border-left: 4px solid #b71c1c;
+    text-align: center;
+    font-weight: bold;
+}
